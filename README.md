@@ -16,4 +16,4 @@ Yusuf Yılmaz
 
 Under development. Compatibility with other software versions has not been confirmed.
 
-Installation and rollback instructions will be provided in Turkish, German, and English.
+The release package includes installation and rollback instructions in English, German, and Turkish.
