@@ -8,6 +8,18 @@ This project documents how to activate the factory Qibla compass on Audi MIB2 sy
 - Infotainment system: Harman MIB2
 - Software version: `MHI2_ER_AU37x_P5089_MU1326`
 
+## On-vehicle test
+
+The Qibla compass was installed and successfully tested on the vehicle listed above.
+
+![Active Qibla compass screen in the Audi MMI](qibla-compass-active.jpg)
+
+*Qibla compass screen displayed in the MMI.*
+
+![Mekke menu entry in the Audi MMI navigation menu](qibla-menu-entry.jpg)
+
+*The “Mekke” menu entry in the navigation menu.*
+
 ## Download
 
 [Download the installation package (ZIP)](https://github.com/YsfYlmzTech/Qibla-Compass-Audi-A3-MHI2/releases/download/v0.1.0/Mekka-Kompass-MU1326-DE-TR-EN.zip)
